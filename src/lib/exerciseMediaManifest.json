@@ -1,0 +1,1007 @@
+[
+  {
+    "id": "EX001",
+    "exercise_name": "Flexiones tradicionales",
+    "asset_path": "./assets/exercises/EX001/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente. Obra base de Everkinetic (https://github.com/everkinetic/data/blob/main/dist/svg/0077-tension.svg), CC BY-SA 4.0.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Push-up. Secuencia local tomada de push-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX001/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX001/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX001/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "push-up"
+  },
+  {
+    "id": "EX002",
+    "exercise_name": "Flexiones con rodillas apoyadas",
+    "asset_path": "./assets/exercises/EX002/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Knee Push-up. Secuencia local tomada de knee-push-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX002/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX002/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX002/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "knee-push-up"
+  },
+  {
+    "id": "EX003",
+    "exercise_name": "Flexiones contra la pared",
+    "asset_path": "./assets/exercises/EX003/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Wall Push-up. Secuencia local tomada de wall-push-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX003/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX003/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX003/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "wall-push-up"
+  },
+  {
+    "id": "EX005",
+    "exercise_name": "Flexiones con agarre amplio",
+    "asset_path": "./assets/exercises/EX005/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Wide Push-up. Secuencia local tomada de wide-push-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX005/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX005/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX005/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "wide-push-up"
+  },
+  {
+    "id": "EX008",
+    "exercise_name": "Flexiones con pies elevados",
+    "asset_path": "./assets/exercises/EX008/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Decline Push-up. Secuencia local tomada de decline-push-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX008/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX008/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX008/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "decline-push-up"
+  },
+  {
+    "id": "EX010",
+    "asset_path": "./assets/exercises/EX010/frame-1.webp",
+    "source_name": "Open Exercise Illustrations v1.0.0",
+    "source_url": "https://github.com/hitmanrepo/open-exercise-illustrations",
+    "author": "No individualizado; conjunto publicado por hitmanrepo",
+    "license": "CC0 1.0 Universal",
+    "attribution": "Atribución no exigida por CC0; crédito conservado: Open Exercise Illustrations / hitmanrepo.",
+    "format": "WebP 768×1024",
+    "review_status": "reviewed",
+    "technical_notes": "Revisión visual comparada con la ficha. Correspondencia exacta con el alias one-arm backpack row: mochila en remo unilateral, tronco inclinado y mano libre apoyada en el muslo. Fuente publicada como conjunto con ilustraciones generadas por IA; revisión visual manual, sin validación por entrenador.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX010/frame-1.webp",
+        "label": "Inicio"
+      },
+      {
+        "path": "./assets/exercises/EX010/frame-2.webp",
+        "label": "Posición de recorrido máximo"
+      }
+    ],
+    "source": "open-exercise-illustrations",
+    "slug": "backpack-row"
+  },
+  {
+    "id": "EX011",
+    "exercise_name": "Dominada escapular",
+    "asset_path": "./assets/exercises/EX011/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Scapular Pull-up. Secuencia local tomada de scapular-pull-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX011/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX011/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX011/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "scapular-pull-up"
+  },
+  {
+    "id": "EX012",
+    "exercise_name": "Dominada pronada",
+    "asset_path": "./assets/exercises/EX012/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente. Obra base de Everkinetic (https://github.com/everkinetic/data/blob/main/dist/svg/0087-tension.svg), CC BY-SA 4.0.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Pull-up. Secuencia local tomada de pull-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX012/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX012/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX012/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "pull-up"
+  },
+  {
+    "id": "EX013",
+    "exercise_name": "Dominada supina (chin-up)",
+    "asset_path": "./assets/exercises/EX013/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente. Obra base de Everkinetic (https://github.com/everkinetic/data/blob/main/dist/svg/0090-tension.svg), CC BY-SA 4.0.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Chin-up. Secuencia local tomada de chin-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX013/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX013/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX013/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "chin-up"
+  },
+  {
+    "id": "EX014",
+    "exercise_name": "Elevación Y en el suelo",
+    "asset_path": "./assets/exercises/EX014/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Prone Y Raise. Secuencia local tomada de prone-y-raise; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX014/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX014/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX014/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "prone-y-raise"
+  },
+  {
+    "id": "EX015",
+    "asset_path": "./assets/exercises/EX015/frame-1.webp",
+    "source_name": "Open Exercise Illustrations v1.0.0",
+    "source_url": "https://github.com/hitmanrepo/open-exercise-illustrations",
+    "author": "No individualizado; conjunto publicado por hitmanrepo",
+    "license": "CC0 1.0 Universal",
+    "attribution": "Atribución no exigida por CC0; crédito conservado: Open Exercise Illustrations / hitmanrepo.",
+    "format": "WebP 1024×768",
+    "review_status": "reviewed",
+    "technical_notes": "Revisión visual comparada con la ficha. Prone T-Raise con peso corporal sobre el suelo; coincide con la elevación en T descrita en la ficha. Fuente publicada como conjunto con ilustraciones generadas por IA; revisión visual manual, sin validación por entrenador.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX015/frame-1.webp",
+        "label": "Inicio"
+      },
+      {
+        "path": "./assets/exercises/EX015/frame-2.webp",
+        "label": "Posición de recorrido máximo"
+      }
+    ],
+    "source": "open-exercise-illustrations",
+    "slug": "prone-t-raise"
+  },
+  {
+    "id": "EX016",
+    "exercise_name": "Ángel inverso en el suelo",
+    "asset_path": "./assets/exercises/EX016/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Reverse Snow Angel. Secuencia local tomada de reverse-snow-angel; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX016/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX016/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX016/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "reverse-snow-angel"
+  },
+  {
+    "id": "EX017",
+    "exercise_name": "Bird Dog",
+    "asset_path": "./assets/exercises/EX017/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Bird Dog. Secuencia local tomada de bird-dog; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX017/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX017/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX017/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "bird-dog"
+  },
+  {
+    "id": "EX018",
+    "exercise_name": "Flexiones Pike",
+    "asset_path": "./assets/exercises/EX018/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Pike Push-up. Secuencia local tomada de pike-push-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX018/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX018/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX018/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "pike-push-up"
+  },
+  {
+    "id": "EX022",
+    "asset_path": "./assets/exercises/EX022/frame-1.webp",
+    "source_name": "Open Exercise Illustrations v1.0.0",
+    "source_url": "https://github.com/hitmanrepo/open-exercise-illustrations",
+    "author": "No individualizado; conjunto publicado por hitmanrepo",
+    "license": "CC0 1.0 Universal",
+    "attribution": "Atribución no exigida por CC0; crédito conservado: Open Exercise Illustrations / hitmanrepo.",
+    "format": "WebP 768×1024",
+    "review_status": "reviewed",
+    "technical_notes": "Revisión visual comparada con la ficha. Wall Slides de pie frente a la pared; los fotogramas muestran brazos apoyados que suben por la pared. Fuente publicada como conjunto con ilustraciones generadas por IA; revisión visual manual, sin validación por entrenador.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX022/frame-1.webp",
+        "label": "Inicio"
+      },
+      {
+        "path": "./assets/exercises/EX022/frame-2.webp",
+        "label": "Posición de recorrido máximo"
+      }
+    ],
+    "source": "open-exercise-illustrations",
+    "slug": "wall-slides"
+  },
+  {
+    "id": "EX024",
+    "exercise_name": "Flexiones Pike con pies elevados",
+    "asset_path": "./assets/exercises/EX024/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Feet-Elevated Pike Push-up. Secuencia local tomada de feet-elevated-pike-push-up; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX024/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX024/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX024/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "feet-elevated-pike-push-up"
+  },
+  {
+    "id": "EX026",
+    "exercise_name": "Curl unilateral con mochila",
+    "asset_path": "./assets/exercises/EX026/frame-1.webp",
+    "source_name": "Open Exercise Illustrations v1.0.0",
+    "source_url": "https://github.com/hitmanrepo/open-exercise-illustrations",
+    "author": "No individualizado; conjunto publicado por hitmanrepo",
+    "license": "CC0 1.0 Universal",
+    "attribution": "Atribución no exigida por CC0; crédito conservado: Open Exercise Illustrations / hitmanrepo.",
+    "format": "WebP 768×1024",
+    "review_status": "reviewed",
+    "technical_notes": "Revisión visual comparada con la ficha. Backpack Biceps Curl unilateral; la mochila se sostiene por el asa y se flexiona un codo, como indica la ficha. Fuente publicada como conjunto con ilustraciones generadas por IA; revisión visual manual, sin validación por entrenador.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX026/frame-1.webp",
+        "label": "Inicio"
+      },
+      {
+        "path": "./assets/exercises/EX026/frame-2.webp",
+        "label": "Posición de recorrido máximo"
+      }
+    ],
+    "source": "open-exercise-illustrations",
+    "slug": "backpack-biceps-curl"
+  },
+  {
+    "id": "EX037",
+    "exercise_name": "Plancha frontal",
+    "asset_path": "./assets/exercises/EX037/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Plank. Secuencia local tomada de plank; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX037/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX037/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX037/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "plank"
+  },
+  {
+    "id": "EX038",
+    "exercise_name": "Plancha lateral",
+    "asset_path": "./assets/exercises/EX038/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente. Obra base de Everkinetic (https://github.com/everkinetic/data/blob/main/dist/svg/0113-tension.svg), CC BY-SA 4.0.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Side Plank. Secuencia local tomada de side-plank; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX038/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX038/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX038/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "side-plank"
+  },
+  {
+    "id": "EX039",
+    "exercise_name": "Dead Bug",
+    "asset_path": "./assets/exercises/EX039/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Dead Bug. Secuencia local tomada de dead-bug; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX039/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX039/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX039/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "dead-bug"
+  },
+  {
+    "id": "EX040",
+    "exercise_name": "Crunch inverso",
+    "asset_path": "./assets/exercises/EX040/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente. Obra base de Everkinetic (https://github.com/everkinetic/data/blob/main/dist/svg/0287-tension.svg), CC BY-SA 4.0.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Reverse Crunch. Secuencia local tomada de reverse-crunch; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX040/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX040/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX040/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "reverse-crunch"
+  },
+  {
+    "id": "EX041",
+    "exercise_name": "Crunch bicicleta",
+    "asset_path": "./assets/exercises/EX041/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente. Obra base de Everkinetic (https://github.com/everkinetic/data/blob/main/dist/svg/0284-tension.svg), CC BY-SA 4.0.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Bicycle Crunch. Secuencia local tomada de bicycle-crunch; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX041/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX041/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX041/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "bicycle-crunch"
+  },
+  {
+    "id": "EX043",
+    "exercise_name": "Hollow Body Hold",
+    "asset_path": "./assets/exercises/EX043/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Hollow Body Hold. Secuencia local tomada de hollow-body-hold; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX043/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX043/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX043/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "hollow-body-hold"
+  },
+  {
+    "id": "EX044",
+    "exercise_name": "Mountain Climbers",
+    "asset_path": "./assets/exercises/EX044/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Mountain Climber. Secuencia local tomada de mountain-climber; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX044/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX044/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX044/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "mountain-climber"
+  },
+  {
+    "id": "EX045",
+    "exercise_name": "Elevación de piernas tumbado",
+    "asset_path": "./assets/exercises/EX045/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Lying Leg Raise. Secuencia local tomada de lying-leg-raise; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX045/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX045/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX045/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "lying-leg-raise"
+  },
+  {
+    "id": "EX046",
+    "exercise_name": "Giros rusos sin carga",
+    "asset_path": "./assets/exercises/EX046/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Russian Twist. Secuencia local tomada de russian-twist; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX046/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX046/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX046/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "russian-twist"
+  },
+  {
+    "id": "EX047",
+    "exercise_name": "Sentadilla tradicional",
+    "asset_path": "./assets/exercises/EX047/frame-1.webp",
+    "source_name": "RepDB @repdb/exercises 2026.11.1",
+    "source_url": "https://github.com/RepDB/exercise-dataset",
+    "author": "Sergei Argutin (RepDB)",
+    "license": "RepDB Free Tier License v1.0",
+    "attribution": "Exercise data by RepDB (repdb.co)",
+    "format": "WebP 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Bodyweight Squat; equipo de referencia: peso corporal. Se muestran start y peak.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX047/frame-1.webp",
+        "label": "Inicio"
+      },
+      {
+        "path": "./assets/exercises/EX047/frame-2.webp",
+        "label": "Posición de recorrido máximo"
+      }
+    ],
+    "source": "repdb",
+    "slug": "bodyweight-squat"
+  },
+  {
+    "id": "EX049",
+    "exercise_name": "Zancada hacia atrás",
+    "asset_path": "./assets/exercises/EX049/frame-1.webp",
+    "source_name": "RepDB @repdb/exercises 2026.11.1",
+    "source_url": "https://github.com/RepDB/exercise-dataset",
+    "author": "Sergei Argutin (RepDB)",
+    "license": "RepDB Free Tier License v1.0",
+    "attribution": "Exercise data by RepDB (repdb.co)",
+    "format": "WebP 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Bodyweight Reverse Lunge; equipo de referencia: peso corporal. Se muestran start y peak.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX049/frame-1.webp",
+        "label": "Inicio"
+      },
+      {
+        "path": "./assets/exercises/EX049/frame-2.webp",
+        "label": "Posición de recorrido máximo"
+      }
+    ],
+    "source": "repdb",
+    "slug": "bodyweight-reverse-lunge"
+  },
+  {
+    "id": "EX051",
+    "exercise_name": "Puente de glúteos",
+    "asset_path": "./assets/exercises/EX051/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente. Obra base de Everkinetic (https://github.com/everkinetic/data/blob/main/dist/svg/0109-tension.svg), CC BY-SA 4.0.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Glute Bridge. Secuencia local tomada de glute-bridge; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX051/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX051/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX051/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "glute-bridge"
+  },
+  {
+    "id": "EX052",
+    "exercise_name": "Puente de glúteos unilateral",
+    "asset_path": "./assets/exercises/EX052/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Single-Leg Glute Bridge. Secuencia local tomada de single-leg-glute-bridge; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX052/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX052/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX052/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "single-leg-glute-bridge"
+  },
+  {
+    "id": "EX054",
+    "exercise_name": "Elevación de pantorrillas",
+    "asset_path": "./assets/exercises/EX054/frame-1.webp",
+    "source_name": "RepDB @repdb/exercises 2026.11.1",
+    "source_url": "https://github.com/RepDB/exercise-dataset",
+    "author": "Sergei Argutin (RepDB)",
+    "license": "RepDB Free Tier License v1.0",
+    "attribution": "Exercise data by RepDB (repdb.co)",
+    "format": "WebP 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Bodyweight Calf Raise; equipo de referencia: peso corporal. Se muestran start y peak.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX054/frame-1.webp",
+        "label": "Inicio"
+      },
+      {
+        "path": "./assets/exercises/EX054/frame-2.webp",
+        "label": "Posición de recorrido máximo"
+      }
+    ],
+    "source": "repdb",
+    "slug": "bodyweight-calf-raise"
+  },
+  {
+    "id": "EX055",
+    "exercise_name": "Elevación unilateral de pantorrillas",
+    "asset_path": "./assets/exercises/EX055/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Single-Leg Calf Raise. Secuencia local tomada de single-leg-calf-raise; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX055/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX055/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX055/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "single-leg-calf-raise"
+  },
+  {
+    "id": "EX056",
+    "exercise_name": "Sentadilla isométrica en pared",
+    "asset_path": "./assets/exercises/EX056/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Wall Sit. Secuencia local tomada de wall-sit; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX056/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX056/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX056/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "wall-sit"
+  },
+  {
+    "id": "EX057",
+    "exercise_name": "Clamshell",
+    "asset_path": "./assets/exercises/EX057/frame-1.webp",
+    "source_name": "RepDB @repdb/exercises 2026.11.1",
+    "source_url": "https://github.com/RepDB/exercise-dataset",
+    "author": "Sergei Argutin (RepDB)",
+    "license": "RepDB Free Tier License v1.0",
+    "attribution": "Exercise data by RepDB (repdb.co)",
+    "format": "WebP 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Clamshells; equipo de referencia: peso corporal. Se muestran start y peak.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX057/frame-1.webp",
+        "label": "Inicio"
+      },
+      {
+        "path": "./assets/exercises/EX057/frame-2.webp",
+        "label": "Posición de recorrido máximo"
+      }
+    ],
+    "source": "repdb",
+    "slug": "clamshells"
+  },
+  {
+    "id": "EX058",
+    "exercise_name": "Patada de glúteo",
+    "asset_path": "./assets/exercises/EX058/frame-1.webp",
+    "source_name": "RepDB @repdb/exercises 2026.11.1",
+    "source_url": "https://github.com/RepDB/exercise-dataset",
+    "author": "Sergei Argutin (RepDB)",
+    "license": "RepDB Free Tier License v1.0",
+    "attribution": "Exercise data by RepDB (repdb.co)",
+    "format": "WebP 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Glute Kickback; equipo de referencia: peso corporal. Se muestran start y peak.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX058/frame-1.webp",
+        "label": "Inicio"
+      },
+      {
+        "path": "./assets/exercises/EX058/frame-2.webp",
+        "label": "Posición de recorrido máximo"
+      }
+    ],
+    "source": "repdb",
+    "slug": "glute-kickback"
+  },
+  {
+    "id": "EX059",
+    "exercise_name": "Fire Hydrant",
+    "asset_path": "./assets/exercises/EX059/frame-1.png",
+    "source_name": "Workout Guide SVGs @bryllim/workout-guide 1.0.0",
+    "source_url": "https://github.com/avidevper/workout-guide-svgs",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bryl Lim; CC BY-SA 4.0; cambios: rasterización y color monocromo por la fuente.",
+    "format": "PNG 512×512",
+    "review_status": "reviewed",
+    "technical_notes": "Correspondencia revisada con Fire Hydrant. Secuencia local tomada de fire-hydrant; 3 fotogramas. Ficha describe el mismo movimiento.",
+    "frames": [
+      {
+        "path": "./assets/exercises/EX059/frame-1.png",
+        "label": "Posición 1 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX059/frame-2.png",
+        "label": "Posición 2 de 3"
+      },
+      {
+        "path": "./assets/exercises/EX059/frame-3.png",
+        "label": "Posición 3 de 3"
+      }
+    ],
+    "source": "guide",
+    "slug": "fire-hydrant"
+  }
+]
